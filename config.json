@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "productselete",
+        "uuid": 19026117,
+        "checksum": "xbd9jy6"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
